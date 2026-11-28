@@ -20,4 +20,5 @@ jobs:
             exit 1
           fi
           BASE_URL="${WORKER_URL%/}"
-          curl -fsS "${BASE_URL}/cron?secret=${CRON_SECRET}"
+          curl -fsS --max-time 25 --retry 1 "${BASE_URL}/cron?secret=${CRON_SECRET}"
+
