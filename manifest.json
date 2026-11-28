@@ -1,0 +1,19 @@
+{
+  "name": "Расписание Физфак — ДЗ и пары",
+  "short_name": "Физфак ДЗ",
+  "description": "Расписание пар и домашние задания для студентов Физфака с офлайн-режимом",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e1621",
+  "theme_color": "#2481cc",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%232481cc'/%3E%3Cpath d='M256 128L96 204l160 76 160-76-160-76zm-96 140v72c0 32 43 58 96 58s96-26 96-58v-72l-96 46-96-46z' fill='%23ffffff'/%3E%3C/svg%3E",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
